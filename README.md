@@ -1,1 +1,1 @@
-# SecondProjectKosyachenko
+# Второй проект Косяченко
